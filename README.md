@@ -1,4 +1,5 @@
 # LTEE variant calling
+[![DOI](https://zenodo.org/badge/github/1507458166.svg)](https://doi.org/10.5281/zenodo.25575290)
 
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
 Lenski's Long-Term Evolution Experiment (LTEE), frozen at 5,000, 15,000 and

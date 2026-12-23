@@ -12,6 +12,7 @@ repository-code: "https://github.com/Xaviants/ltee-project"
 license: MIT
 version: 0.1.0
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.25575290"
 keywords:
   - reproducibility
   - variant calling
